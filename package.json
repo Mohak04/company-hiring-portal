@@ -1,0 +1,16 @@
+{
+  "name": "hiredin-company-panel",
+  "version": "1.0.0",
+  "description": "HiredIn Company Panel monorepo",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && node seed/seed.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
